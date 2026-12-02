@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Feedback | Digital Etiquette</title><link rel="stylesheet" href="css/style.css"><script src="js/app.js" defer></script></head>
+<body>
+<header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">DE</span><span>Digital<span class="brand-accent">Etiquette</span><small>Think • Type • Respect</small></span></a><button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button><nav class="nav"><a href="index.html">Home</a><a href="rules.html">Guidelines</a><a href="scenarios.html">Real-life Scenarios</a><a href="quiz.html">Assessment</a><a class="active" href="feedback.html">Feedback</a></nav><button class="theme-toggle" type="button" aria-label="Toggle colour theme">◐</button></header>
+<main class="page-wrap">
+  <section class="page-intro"><p class="eyebrow">Help us improve</p><h1>Share your <span>feedback.</span></h1><p>Tell us what you learned or suggest a topic that should be explained better.</p></section>
+  <section class="feedback-layout">
+    <div class="feedback-aside"><span class="feature-icon violet">✉</span><h2>Your voice matters.</h2><p>This demonstration form validates the entries and saves feedback only in this browser using local storage. It does not send information to a server.</p><div class="privacy-note">🔒 Your feedback stays on this device in this demo.</div></div>
+    <form id="feedbackForm" class="feedback-form" novalidate>
+      <label for="studentName">Name <span>(required)</span></label><input id="studentName" name="studentName" type="text" placeholder="Enter your name" required minlength="2">
+      <label for="studentEmail">Email <span>(required)</span></label><input id="studentEmail" name="studentEmail" type="email" placeholder="name@example.com" required>
+      <label for="rating">How useful was this website?</label><select id="rating" name="rating" required><option value="">Select a rating</option><option>Very useful</option><option>Useful</option><option>Somewhat useful</option><option>Needs improvement</option></select>
+      <label for="message">Your feedback <span>(at least 10 characters)</span></label><textarea id="message" name="message" rows="5" placeholder="Write your suggestions..." required minlength="10"></textarea>
+      <p id="formError" class="form-error" role="alert"></p>
+      <button class="button primary" type="submit">Save feedback →</button><div id="feedbackSuccess" class="success-message" role="status" hidden></div>
+    </form>
+  </section>
+</main>
+<footer class="footer"><div><strong>Digital Etiquette</strong><p>Learn to connect with care.</p></div><p>Web Technology Lab · 34261107</p><p>Educational student project</p></footer>
+</body></html>

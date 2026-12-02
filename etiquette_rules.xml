@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<digitalEtiquette resourceVersion="1.0">
+  <title>Digital Etiquette Learning Resource</title>
+  <description>Structured learning points for respectful and responsible online communication.</description>
+  <rules>
+    <rule id="communication">
+      <name>Communicate clearly</name>
+      <summary>Write understandable messages and choose a suitable tone.</summary>
+      <example>Use a polite greeting and provide enough context.</example>
+    </rule>
+    <rule id="privacy">
+      <name>Protect privacy and ask for consent</name>
+      <summary>Do not share another person's private information or content without permission.</summary>
+      <example>Ask before posting a friend's photo or private message.</example>
+    </rule>
+    <rule id="respect">
+      <name>Respect people and differences</name>
+      <summary>Disagree with ideas without insulting or harassing people.</summary>
+      <example>Explain your view calmly and avoid personal attacks.</example>
+    </rule>
+    <rule id="sharing">
+      <name>Think before you share</name>
+      <summary>Verify information using reliable sources before forwarding it.</summary>
+      <example>Check the original source and publication date.</example>
+    </rule>
+    <rule id="timing">
+      <name>Respect time and availability</name>
+      <summary>Do not expect immediate replies and consider suitable messaging times.</summary>
+      <example>For a non-urgent message, allow the recipient to reply when free.</example>
+    </rule>
+    <rule id="credit">
+      <name>Give credit for others' work</name>
+      <summary>Respect creators' work and follow permission or licence conditions.</summary>
+      <example>Mention the creator or source when required.</example>
+    </rule>
+  </rules>
+</digitalEtiquette>
